@@ -1,0 +1,83 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  background: linear-gradient(135deg, #f0f4ff, #e6f7f4);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  padding: 40px;
+  max-width: 480px;
+  width: 100%;
+  text-align: center;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 16px;
+  border: 4px solid #e6f7f4;
+}
+
+h1 {
+  font-size: 1.8rem;
+  color: #222;
+}
+
+.role {
+  color: #4a90a4;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.section {
+  text-align: left;
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid #eee;
+}
+
+.section h2 {
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.section p,
+.section li {
+  color: #555;
+  line-height: 1.7;
+}
+
+.section ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.section li::before {
+  content: "・";
+  color: #4a90a4;
+}
+
+a {
+  color: #4a90a4;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
